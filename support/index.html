@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curlew – Support · Hilfe</title>
+<meta name="description" content="Support for the iOS app Curlew (training analysis and planning with AI).">
+<!-- Support-Seite für App Store Connect (Support-URL), 9 Sprachen (v0.50), gleicher Aufbau wie ../datenschutz/.
+     Sprache: ?lang=xx in der URL, sonst die Sprache des Browsers, sonst Englisch.
+     Kein externes JavaScript, keine externen Quellen, keine Cookies. -->
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --line: #e5e5ea;
+    --accent: #0a7d5a;
+    --chip: #f2f2f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --line: #2c2c2e;
+      --accent: #3ddc97;
+      --chip: #1c1c1e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic",
+      "PingFang SC", "Hiragino Sans", "Microsoft YaHei", "Yu Gothic", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 28px; }
+  nav a {
+    padding: 4px 10px; border-radius: 999px; background: var(--chip); color: var(--text);
+    text-decoration: none; font-size: 15px; border: 1px solid var(--line);
+  }
+  nav a[aria-current="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 28px; }
+  h2 { font-size: 19px; margin: 30px 0 6px; color: var(--accent); }
+  h3 { font-size: 17px; margin: 18px 0 2px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); }
+  .contact { unicode-bidi: plaintext; }
+  article[dir="rtl"] { text-align: right; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+<noscript><style>article[hidden] { display: block; } article + article { margin-top: 64px; border-top: 2px solid var(--line); padding-top: 24px; }</style></noscript>
+</head>
+<body>
+<main>
+  <nav aria-label="Language / Sprache">
+    <a href="?lang=de" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+    <a href="?lang=en" hreflang="en" lang="en" data-lang="en">English</a>
+    <a href="?lang=fr" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+    <a href="?lang=it" hreflang="it" lang="it" data-lang="it">Italiano</a>
+    <a href="?lang=es" hreflang="es" lang="es" data-lang="es">Español</a>
+    <a href="?lang=pl" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <a href="?lang=ar" hreflang="ar" lang="ar" data-lang="ar">العربية</a>
+    <a href="?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a>
+    <a href="?lang=ja" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+  </nav>
+
+  <!-- Deutsch (Quelltext) -->
+  <article lang="de" data-lang="de" hidden>
+    <h1>Hilfe und Kontakt</h1>
+    <p class="meta">App «Curlew» für iPhone</p>
+    <p>Curlew analysiert deine Trainings und plant die nächsten Tage mit der KI deiner Wahl (Google Gemini oder Anthropic Claude). Die Daten kommen aus Garmin Connect, Apple Health, Polar, Strava oder aus Dateien (FIT, GPX, TCX).</p>
+    <h2>Kontakt</h2>
+    <p>Fragen, Fehler und Wünsche an <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. Bitte nenne die Version der App (Einstellungen › Info) und dein iPhone-Modell.</p>
+    <h2>Häufige Fragen</h2>
+    <h3>Was brauche ich?</h3>
+    <p>Mindestens eine Datenquelle und einen eigenen API-Schlüssel für Google Gemini oder Anthropic Claude. Der Einrichtungsassistent führt dich durch beides.</p>
+    <h3>Was kostet die KI?</h3>
+    <p>Google Gemini hat einen Gratis-Tarif mit Limits; dort kann Google deine Eingaben zur Verbesserung seiner Dienste verwenden. Anthropic Claude rechnet pro Nutzung ab, für Curlew etwa 3–5 USD pro Monat. Die Kosten rechnet der Anbieter direkt mit dir ab.</p>
+    <h3>Wo sind meine Daten?</h3>
+    <p>Auf deinem iPhone. Curlew hat keinen eigenen Server. Für Analysen und Planung gehen Trainingsdaten an den KI-Anbieter, den du gewählt hast. Details in der <a href="../datenschutz/?lang=de">Datenschutzerklärung</a>.</p>
+    <h3>Wie verbinde ich Garmin?</h3>
+    <p>In Garmin Connect (Web) unter Einstellungen einen Personal API Key erstellen und in Curlew unter Einstellungen › Datenquellen › Garmin eintragen. Curlew fragt nie nach deinem Garmin-Passwort.</p>
+    <h3>Wie ändere ich den Trainingsplan?</h3>
+    <p>Im Tab «Coach» per Chat, z. B. «Verschieb das lange Training auf Sonntag» oder «Ich bin ab Montag eine Woche in den Ferien».</p>
+    <h3>Wie lösche ich mein Konto und meine Daten?</h3>
+    <p>Einstellungen › Konto › «Konto löschen» entfernt die Verknüpfung mit Google, Apple bzw. der E-Mail-Adresse. Alle übrigen Daten löschst du, indem du die App vom iPhone entfernst.</p>
+    <footer>Curlew gibt Trainingsempfehlungen, keine medizinische Beratung. Bei Beschwerden, Fieber oder Brustschmerzen ärztlich abklären lassen.</footer>
+  </article>
+
+  <article lang="en" data-lang="en" hidden>
+    <h1>Help and Contact</h1>
+    <p class="meta">“Curlew” app for iPhone</p>
+    <p>Curlew analyzes your workouts and plans the coming days with the AI of your choice (Google Gemini or Anthropic Claude). Data comes from Garmin Connect, Apple Health, Polar, Strava or files (FIT, GPX, TCX).</p>
+    <h2>Contact</h2>
+    <p>Questions, bugs and suggestions: <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. Please include the app version (Settings › Info) and your iPhone model.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>What do I need?</h3>
+    <p>At least one data source and your own API key for Google Gemini or Anthropic Claude. The setup assistant guides you through both.</p>
+    <h3>What does the AI cost?</h3>
+    <p>Google Gemini has a free tier with limits; on it, Google may use your input to improve its services. Anthropic Claude charges per use, roughly USD 3–5 per month for Curlew. The provider bills you directly.</p>
+    <h3>Where is my data?</h3>
+    <p>On your iPhone. Curlew has no server of its own. For analysis and planning, workout data is sent to the AI provider you chose. Details in the <a href="../datenschutz/?lang=en">privacy policy</a>.</p>
+    <h3>How do I connect Garmin?</h3>
+    <p>Create a Personal API Key in Garmin Connect (web) under Settings and enter it in Curlew under Settings › Data sources › Garmin. Curlew never asks for your Garmin password.</p>
+    <h3>How do I change my training plan?</h3>
+    <p>In the “Coach” tab via chat, e.g. “Move the long ride to Sunday” or “I’m on holiday for a week from Monday”.</p>
+    <h3>How do I delete my account and data?</h3>
+    <p>Settings › Account › “Delete account” removes the link to Google, Apple or your email address. All other data is deleted when you remove the app from your iPhone.</p>
+    <footer>Curlew provides training recommendations, not medical advice. If you have symptoms, fever or chest pain, see a doctor.</footer>
+  </article>
+
+  <article lang="fr" data-lang="fr" hidden>
+    <h1>Aide et contact</h1>
+    <p class="meta">App « Curlew » pour iPhone</p>
+    <p>Curlew analyse vos entraînements et planifie les jours à venir avec l’IA de votre choix (Google Gemini ou Anthropic Claude). Les données proviennent de Garmin Connect, Apple Santé, Polar, Strava ou de fichiers (FIT, GPX, TCX).</p>
+    <h2>Contact</h2>
+    <p>Questions, erreurs et suggestions : <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. Merci d’indiquer la version de l’app (Réglages › Info) et votre modèle d’iPhone.</p>
+    <h2>Questions fréquentes</h2>
+    <h3>De quoi ai-je besoin ?</h3>
+    <p>D’au moins une source de données et de votre propre clé API pour Google Gemini ou Anthropic Claude. L’assistant de configuration vous guide pour les deux.</p>
+    <h3>Combien coûte l’IA ?</h3>
+    <p>Google Gemini propose une offre gratuite avec des limites ; Google peut alors utiliser vos saisies pour améliorer ses services. Anthropic Claude est facturé à l’usage, environ 3 à 5 USD par mois pour Curlew. Le fournisseur vous facture directement.</p>
+    <h3>Où sont mes données ?</h3>
+    <p>Sur votre iPhone. Curlew n’a pas de serveur propre. Pour l’analyse et la planification, les données d’entraînement sont envoyées au fournisseur d’IA que vous avez choisi. Détails dans la <a href="../datenschutz/?lang=fr">déclaration de confidentialité</a>.</p>
+    <h3>Comment connecter Garmin ?</h3>
+    <p>Créez une Personal API Key dans Garmin Connect (web) sous Paramètres et saisissez-la dans Curlew sous Réglages › Sources de données › Garmin. Curlew ne vous demande jamais votre mot de passe Garmin.</p>
+    <h3>Comment modifier mon plan d’entraînement ?</h3>
+    <p>Dans l’onglet « Coach » par chat, p. ex. « Déplace la sortie longue à dimanche » ou « Je suis en vacances une semaine dès lundi ».</p>
+    <h3>Comment supprimer mon compte et mes données ?</h3>
+    <p>Réglages › Compte › « Supprimer le compte » supprime le lien avec Google, Apple ou votre adresse e-mail. Toutes les autres données sont supprimées lorsque vous supprimez l’app de votre iPhone.</p>
+    <footer>Curlew fournit des recommandations d’entraînement, pas de conseils médicaux. En cas de symptômes, de fièvre ou de douleurs thoraciques, consultez un médecin.</footer>
+  </article>
+
+  <article lang="it" data-lang="it" hidden>
+    <h1>Assistenza e contatto</h1>
+    <p class="meta">App «Curlew» per iPhone</p>
+    <p>Curlew analizza i tuoi allenamenti e pianifica i prossimi giorni con l’IA che scegli tu (Google Gemini o Anthropic Claude). I dati provengono da Garmin Connect, Apple Salute, Polar, Strava o da file (FIT, GPX, TCX).</p>
+    <h2>Contatto</h2>
+    <p>Domande, errori e suggerimenti: <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. Indica la versione dell’app (Impostazioni › Info) e il modello del tuo iPhone.</p>
+    <h2>Domande frequenti</h2>
+    <h3>Di cosa ho bisogno?</h3>
+    <p>Di almeno una fonte di dati e della tua chiave API per Google Gemini o Anthropic Claude. L’assistente di configurazione ti guida in entrambi i passaggi.</p>
+    <h3>Quanto costa l’IA?</h3>
+    <p>Google Gemini offre un piano gratuito con limiti; in questo piano Google può utilizzare i tuoi input per migliorare i propri servizi. Anthropic Claude si paga a consumo, circa 3–5 USD al mese per Curlew. Il fornitore ti addebita direttamente i costi.</p>
+    <h3>Dove sono i miei dati?</h3>
+    <p>Sul tuo iPhone. Curlew non ha un proprio server. Per analisi e pianificazione i dati di allenamento vengono inviati al fornitore di IA che hai scelto. Dettagli nell’<a href="../datenschutz/?lang=it">informativa sulla privacy</a>.</p>
+    <h3>Come collego Garmin?</h3>
+    <p>Crea una Personal API Key in Garmin Connect (web) nelle Impostazioni e inseriscila in Curlew in Impostazioni › Fonti di dati › Garmin. Curlew non ti chiede mai la password di Garmin.</p>
+    <h3>Come modifico il piano di allenamento?</h3>
+    <p>Nella scheda «Coach» tramite chat, ad es. «Sposta l’uscita lunga a domenica» o «Da lunedì sono in vacanza per una settimana».</p>
+    <h3>Come elimino il mio account e i miei dati?</h3>
+    <p>Impostazioni › Account › «Elimina account» rimuove il collegamento con Google, Apple o il tuo indirizzo e-mail. Tutti gli altri dati vengono eliminati quando rimuovi l’app dal tuo iPhone.</p>
+    <footer>Curlew fornisce consigli di allenamento, non consulenza medica. In caso di disturbi, febbre o dolore al petto, consulta un medico.</footer>
+  </article>
+
+  <article lang="es" data-lang="es" hidden>
+    <h1>Ayuda y contacto</h1>
+    <p class="meta">App «Curlew» para iPhone</p>
+    <p>Curlew analiza tus entrenamientos y planifica los próximos días con la IA que elijas (Google Gemini o Anthropic Claude). Los datos proceden de Garmin Connect, Apple Salud, Polar, Strava o de archivos (FIT, GPX, TCX).</p>
+    <h2>Contacto</h2>
+    <p>Preguntas, errores y sugerencias: <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. Indica la versión de la app (Ajustes › Info) y tu modelo de iPhone.</p>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Qué necesito?</h3>
+    <p>Al menos una fuente de datos y tu propia clave API de Google Gemini o Anthropic Claude. El asistente de configuración te guía en ambos pasos.</p>
+    <h3>¿Cuánto cuesta la IA?</h3>
+    <p>Google Gemini tiene un plan gratuito con límites; en él, Google puede usar tus entradas para mejorar sus servicios. Anthropic Claude se paga por uso, unos 3–5 USD al mes para Curlew. El proveedor te cobra directamente.</p>
+    <h3>¿Dónde están mis datos?</h3>
+    <p>En tu iPhone. Curlew no tiene servidor propio. Para el análisis y la planificación, los datos de entrenamiento se envían al proveedor de IA que hayas elegido. Más detalles en la <a href="../datenschutz/?lang=es">política de privacidad</a>.</p>
+    <h3>¿Cómo conecto Garmin?</h3>
+    <p>Crea una Personal API Key en Garmin Connect (web), en Configuración, e introdúcela en Curlew en Ajustes › Fuentes de datos › Garmin. Curlew nunca te pide tu contraseña de Garmin.</p>
+    <h3>¿Cómo cambio mi plan de entrenamiento?</h3>
+    <p>En la pestaña «Coach» por chat, p. ej. «Pasa la salida larga al domingo» o «Desde el lunes estoy una semana de vacaciones».</p>
+    <h3>¿Cómo elimino mi cuenta y mis datos?</h3>
+    <p>Ajustes › Cuenta › «Eliminar cuenta» elimina la vinculación con Google, Apple o tu dirección de correo. Todos los demás datos se eliminan al borrar la app de tu iPhone.</p>
+    <footer>Curlew ofrece recomendaciones de entrenamiento, no asesoramiento médico. Si tienes síntomas, fiebre o dolor en el pecho, consulta a un médico.</footer>
+  </article>
+
+  <article lang="pl" data-lang="pl" hidden>
+    <h1>Pomoc i kontakt</h1>
+    <p class="meta">Aplikacja „Curlew” na iPhone’a</p>
+    <p>Curlew analizuje Twoje treningi i planuje kolejne dni za pomocą wybranej przez Ciebie AI (Google Gemini lub Anthropic Claude). Dane pochodzą z Garmin Connect, aplikacji Zdrowie, Polar, Strava lub z plików (FIT, GPX, TCX).</p>
+    <h2>Kontakt</h2>
+    <p>Pytania, błędy i sugestie: <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. Podaj wersję aplikacji (Ustawienia › Informacje) i model swojego iPhone’a.</p>
+    <h2>Najczęstsze pytania</h2>
+    <h3>Czego potrzebuję?</h3>
+    <p>Co najmniej jednego źródła danych i własnego klucza API do Google Gemini lub Anthropic Claude. Asystent konfiguracji przeprowadzi Cię przez oba kroki.</p>
+    <h3>Ile kosztuje AI?</h3>
+    <p>Google Gemini ma bezpłatny plan z limitami; w tym planie Google może wykorzystywać Twoje dane wejściowe do ulepszania swoich usług. Anthropic Claude rozlicza się za użycie, w Curlew ok. 3–5 USD miesięcznie. Dostawca rozlicza koszty bezpośrednio z Tobą.</p>
+    <h3>Gdzie są moje dane?</h3>
+    <p>Na Twoim iPhonie. Curlew nie ma własnego serwera. Do analizy i planowania dane treningowe są przesyłane do wybranego przez Ciebie dostawcy AI. Szczegóły w <a href="../datenschutz/?lang=pl">polityce prywatności</a>.</p>
+    <h3>Jak połączyć Garmin?</h3>
+    <p>Utwórz Personal API Key w Garmin Connect (w przeglądarce) w Ustawieniach i wpisz go w Curlew w Ustawienia › Źródła danych › Garmin. Curlew nigdy nie prosi o Twoje hasło do Garmin.</p>
+    <h3>Jak zmienić plan treningowy?</h3>
+    <p>W karcie „Coach” przez czat, np. „Przesuń długi trening na niedzielę” lub „Od poniedziałku jestem tydzień na urlopie”.</p>
+    <h3>Jak usunąć konto i dane?</h3>
+    <p>Ustawienia › Konto › „Usuń konto” usuwa powiązanie z Google, Apple lub Twoim adresem e-mail. Wszystkie pozostałe dane usuniesz, usuwając aplikację z iPhone’a.</p>
+    <footer>Curlew udziela zaleceń treningowych, a nie porad medycznych. W razie dolegliwości, gorączki lub bólu w klatce piersiowej skonsultuj się z lekarzem.</footer>
+  </article>
+
+  <article lang="ar" dir="rtl" data-lang="ar" hidden>
+    <h1>المساعدة والتواصل</h1>
+    <p class="meta">تطبيق «Curlew» لجهاز iPhone</p>
+    <p>يحلّل Curlew تدريباتك ويخطط للأيام القادمة باستخدام الذكاء الاصطناعي الذي تختاره (Google Gemini أو Anthropic Claude). تأتي البيانات من Garmin Connect أو «صحتي» أو Polar أو Strava أو من ملفات (FIT وGPX وTCX).</p>
+    <h2>التواصل</h2>
+    <p>للأسئلة والأخطاء والاقتراحات: <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>. يُرجى ذكر إصدار التطبيق (الإعدادات › معلومات) وطراز جهاز iPhone.</p>
+    <h2>الأسئلة الشائعة</h2>
+    <h3>ماذا أحتاج؟</h3>
+    <p>مصدر بيانات واحد على الأقل ومفتاح API خاص بك لـ Google Gemini أو Anthropic Claude. يرشدك مساعد الإعداد خلال الخطوتين.</p>
+    <h3>كم يكلّف الذكاء الاصطناعي؟</h3>
+    <p>يوفّر Google Gemini خطة مجانية بحدود معيّنة، ويمكن لـ Google فيها استخدام مدخلاتك لتحسين خدماتها. أما Anthropic Claude فيُحتسب حسب الاستخدام، أي نحو 3–5 دولارات أمريكية شهريًا مع Curlew. ويحاسبك المزوّد مباشرة.</p>
+    <h3>أين توجد بياناتي؟</h3>
+    <p>على جهاز iPhone الخاص بك. لا يملك Curlew خادمًا خاصًا به. لأغراض التحليل والتخطيط تُرسَل بيانات التدريب إلى مزوّد الذكاء الاصطناعي الذي اخترته. التفاصيل في <a href="../datenschutz/?lang=ar">سياسة الخصوصية</a>.</p>
+    <h3>كيف أربط Garmin؟</h3>
+    <p>أنشئ Personal API Key في Garmin Connect (عبر الويب) ضمن الإعدادات، ثم أدخله في Curlew ضمن الإعدادات › مصادر البيانات › Garmin. لا يطلب Curlew كلمة مرور Garmin أبدًا.</p>
+    <h3>كيف أغيّر خطة التدريب؟</h3>
+    <p>في علامة التبويب «Coach» عبر الدردشة، مثل: «انقل التمرين الطويل إلى يوم الأحد» أو «سأكون في إجازة لمدة أسبوع بدءًا من الاثنين».</p>
+    <h3>كيف أحذف حسابي وبياناتي؟</h3>
+    <p>الإعدادات › الحساب › «حذف الحساب» يزيل الربط مع Google أو Apple أو عنوان بريدك الإلكتروني. وتُحذف جميع البيانات الأخرى عند إزالة التطبيق من جهاز iPhone.</p>
+    <footer>يقدّم Curlew توصيات تدريبية وليس استشارة طبية. عند ظهور أعراض أو حمّى أو ألم في الصدر، راجع طبيبًا.</footer>
+  </article>
+
+  <article lang="zh-Hans" data-lang="zh-Hans" hidden>
+    <h1>帮助与联系</h1>
+    <p class="meta">iPhone 应用“Curlew”</p>
+    <p>Curlew 使用您选择的 AI（Google Gemini 或 Anthropic Claude）分析您的训练并规划接下来的几天。数据来自 Garmin Connect、Apple“健康”、Polar、Strava 或文件（FIT、GPX、TCX）。</p>
+    <h2>联系方式</h2>
+    <p>问题、错误和建议请发送至：<a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a>。请注明应用版本（设置 › 信息）和您的 iPhone 型号。</p>
+    <h2>常见问题</h2>
+    <h3>我需要什么？</h3>
+    <p>至少一个数据来源，以及您自己的 Google Gemini 或 Anthropic Claude API 密钥。设置助理会引导您完成这两步。</p>
+    <h3>AI 的费用是多少？</h3>
+    <p>Google Gemini 提供有限额的免费方案；在该方案下，Google 可能使用您的输入来改进其服务。Anthropic Claude 按用量计费，用于 Curlew 每月约 3–5 美元。费用由提供商直接向您收取。</p>
+    <h3>我的数据在哪里？</h3>
+    <p>在您的 iPhone 上。Curlew 没有自己的服务器。为进行分析和规划，训练数据会发送给您选择的 AI 提供商。详情请参阅<a href="../datenschutz/?lang=zh-Hans">隐私政策</a>。</p>
+    <h3>如何连接 Garmin？</h3>
+    <p>在 Garmin Connect（网页版）的设置中创建 Personal API Key，然后在 Curlew 的“设置 › 数据来源 › Garmin”中输入。Curlew 绝不会询问您的 Garmin 密码。</p>
+    <h3>如何更改训练计划？</h3>
+    <p>在“Coach”标签页中通过聊天进行，例如“把长距离训练移到周日”或“我从周一起休假一周”。</p>
+    <h3>如何删除我的账户和数据？</h3>
+    <p>“设置 › 账户 › 删除账户”会移除与 Google、Apple 或您的电子邮件地址的关联。从 iPhone 上删除应用后，其他所有数据也会被删除。</p>
+    <footer>Curlew 提供的是训练建议，而非医疗建议。如有不适、发热或胸痛，请就医。</footer>
+  </article>
+
+  <article lang="ja" data-lang="ja" hidden>
+    <h1>ヘルプとお問い合わせ</h1>
+    <p class="meta">iPhone用アプリ「Curlew」</p>
+    <p>Curlewは、お選びいただいたAI（Google GeminiまたはAnthropic Claude）でトレーニングを分析し、今後数日の計画を立てます。データはGarmin Connect、ヘルスケア、Polar、Strava、またはファイル（FIT、GPX、TCX）から取り込みます。</p>
+    <h2>お問い合わせ</h2>
+    <p>ご質問、不具合、ご要望は <a class="contact" href="mailto:ueli.ehrbar+coach@gmail.com">ueli.ehrbar+coach@gmail.com</a> までお送りください。アプリのバージョン（設定 › 情報）とiPhoneの機種をお書き添えください。</p>
+    <h2>よくある質問</h2>
+    <h3>何が必要ですか？</h3>
+    <p>少なくとも1つのデータソースと、Google GeminiまたはAnthropic Claudeのご自身のAPIキーが必要です。セットアップアシスタントが両方をご案内します。</p>
+    <h3>AIの費用はいくらですか？</h3>
+    <p>Google Geminiには上限付きの無料プランがあり、このプランではGoogleが入力内容をサービス改善に利用することがあります。Anthropic Claudeは従量課金で、Curlewでの利用は月に約3〜5米ドルです。費用はプロバイダから直接請求されます。</p>
+    <h3>データはどこにありますか？</h3>
+    <p>お使いのiPhoneにあります。Curlewは独自のサーバーを持ちません。分析と計画のため、トレーニングデータはお選びいただいたAIプロバイダに送信されます。詳しくは<a href="../datenschutz/?lang=ja">プライバシーポリシー</a>をご覧ください。</p>
+    <h3>Garminと接続するには？</h3>
+    <p>Garmin Connect（Web版）の設定でPersonal API Keyを作成し、Curlewの「設定 › データソース › Garmin」に入力してください。CurlewがGarminのパスワードを尋ねることはありません。</p>
+    <h3>トレーニング計画を変更するには？</h3>
+    <p>「Coach」タブのチャットで、たとえば「ロングライドを日曜日に移して」や「月曜日から1週間休暇です」と入力してください。</p>
+    <h3>アカウントとデータを削除するには？</h3>
+    <p>「設定 › アカウント › アカウントを削除」で、Google、Apple、またはメールアドレスとの連携が解除されます。その他のデータはすべて、iPhoneからアプリを削除すると消去されます。</p>
+    <footer>Curlewが提供するのはトレーニングの推奨であり、医療上の助言ではありません。症状、発熱、胸の痛みがある場合は医師にご相談ください。</footer>
+  </article>
+</main>
+<script>
+  // Sprache wählen: ?lang=xx, sonst Browsersprache, sonst Englisch
+  (function () {
+    var supported = ["de", "en", "fr", "it", "es", "pl", "ar", "zh-Hans", "ja"];
+    function normalize(code) {
+      if (!code) return null;
+      var lower = code.toLowerCase();
+      if (lower.indexOf("zh") === 0) return "zh-Hans";
+      var base = lower.split("-")[0];
+      return supported.indexOf(base) >= 0 ? base : null;
+    }
+    function pick() {
+      var param = new URLSearchParams(location.search).get("lang");
+      if (param && supported.indexOf(param) >= 0) return param;
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+      for (var i = 0; i < prefs.length; i++) {
+        var match = normalize(prefs[i]);
+        if (match) return match;
+      }
+      return "en";
+    }
+    function show(lang) {
+      var articles = document.querySelectorAll("article[data-lang]");
+      for (var i = 0; i < articles.length; i++) {
+        articles[i].hidden = articles[i].getAttribute("data-lang") !== lang;
+      }
+      var links = document.querySelectorAll("nav a[data-lang]");
+      for (var j = 0; j < links.length; j++) {
+        links[j].setAttribute("aria-current", links[j].getAttribute("data-lang") === lang ? "true" : "false");
+      }
+      document.documentElement.lang = lang;
+      var active = document.querySelector('article[data-lang="' + lang + '"] h1');
+      if (active) document.title = "Curlew – " + active.textContent;
+    }
+    var links = document.querySelectorAll("nav a[data-lang]");
+    for (var k = 0; k < links.length; k++) {
+      links[k].addEventListener("click", function (event) {
+        event.preventDefault();
+        var lang = this.getAttribute("data-lang");
+        show(lang);
+        history.replaceState(null, "", "?lang=" + lang);
+      });
+    }
+    show(pick());
+  })();
+</script>
+</body>
+</html>
